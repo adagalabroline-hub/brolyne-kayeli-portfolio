@@ -1,224 +1,254 @@
 [
     {
-        "src": "assets/work/01-00_Portfolio_Ready-01_ABSA_Brand_Applications-01_Brand_Mocku.jpg",
-        "title": "ABSA Brand Identity - Mockup",
-        "category": "Branding",
-        "original_folder": "00_Portfolio_Ready/01_ABSA_Brand_Applications"
+        "src":  "assets/work/01-00_Portfolio_Ready-01_ABSA_Brand_Applications-01_Brand_Mocku.jpg",
+        "title":  "ABSA Brand Identity - Mockup",
+        "category":  "Branding",
+        "original_folder":  "00_Portfolio_Ready/01_ABSA_Brand_Applications"
     },
     {
-        "src": "assets/work/02-00_Portfolio_Ready-01_ABSA_Brand_Applications-02_Logo.png",
-        "title": "ABSA Logo Design",
-        "category": "Branding",
-        "original_folder": "00_Portfolio_Ready/01_ABSA_Brand_Applications"
+        "src":  "assets/work/02-00_Portfolio_Ready-01_ABSA_Brand_Applications-02_Logo.png",
+        "title":  "ABSA Logo Design",
+        "category":  "Branding",
+        "original_folder":  "00_Portfolio_Ready/01_ABSA_Brand_Applications"
     },
     {
-        "src": "assets/work/03-00_Portfolio_Ready-01_ABSA_Brand_Applications-03_Banner.jpg",
-        "title": "ABSA Brand Banner",
-        "category": "Branding",
-        "original_folder": "00_Portfolio_Ready/01_ABSA_Brand_Applications"
+        "src":  "assets/work/03-00_Portfolio_Ready-01_ABSA_Brand_Applications-03_Banner.jpg",
+        "title":  "ABSA Brand Banner",
+        "category":  "Branding",
+        "original_folder":  "00_Portfolio_Ready/01_ABSA_Brand_Applications"
     },
     {
-        "src": "assets/work/04-00_Portfolio_Ready-01_ABSA_Brand_Applications-04_Brand_Mocku.jpg",
-        "title": "ABSA Brand Application",
-        "category": "Branding",
-        "original_folder": "00_Portfolio_Ready/01_ABSA_Brand_Applications"
+        "src":  "assets/work/04-00_Portfolio_Ready-01_ABSA_Brand_Applications-04_Brand_Mocku.jpg",
+        "title":  "ABSA Brand Application",
+        "category":  "Branding",
+        "original_folder":  "00_Portfolio_Ready/01_ABSA_Brand_Applications"
     },
     {
-        "src": "assets/work/05-00_Portfolio_Ready-01_ABSA_Brand_Applications-05_Red_Brand_M.jpg",
-        "title": "ABSA Red Identity Campaign",
-        "category": "Branding",
-        "original_folder": "00_Portfolio_Ready/01_ABSA_Brand_Applications"
+        "src":  "assets/work/05-00_Portfolio_Ready-01_ABSA_Brand_Applications-05_Red_Brand_M.jpg",
+        "title":  "ABSA Red Identity Campaign",
+        "category":  "Branding",
+        "original_folder":  "00_Portfolio_Ready/01_ABSA_Brand_Applications"
     },
     {
-        "src": "assets/work/06-00_Portfolio_Ready-01_ABSA_Brand_Applications-06_Hoodie.jpg",
-        "title": "ABSA Branded Apparel - Hoodie",
-        "category": "Branding",
-        "original_folder": "00_Portfolio_Ready/01_ABSA_Brand_Applications"
+        "src":  "assets/work/06-00_Portfolio_Ready-01_ABSA_Brand_Applications-06_Hoodie.jpg",
+        "title":  "ABSA Branded Apparel - Hoodie",
+        "category":  "Branding",
+        "original_folder":  "00_Portfolio_Ready/01_ABSA_Brand_Applications"
     },
     {
-        "src": "assets/work/07-00_Portfolio_Ready-01_ABSA_Brand_Applications-07_Tshirt.jpg",
-        "title": "ABSA Branded Apparel - T-Shirt",
-        "category": "Branding",
-        "original_folder": "00_Portfolio_Ready/01_ABSA_Brand_Applications"
+        "src":  "assets/work/07-00_Portfolio_Ready-01_ABSA_Brand_Applications-07_Tshirt.jpg",
+        "title":  "ABSA Branded Apparel - T-Shirt",
+        "category":  "Branding",
+        "original_folder":  "00_Portfolio_Ready/01_ABSA_Brand_Applications"
     },
     {
-        "src": "assets/work/08-00_Portfolio_Ready-02_LID_Studio_Design-01_Promotion.jpg",
-        "title": "LID Studio - Promotional Design I",
-        "category": "Graphic Design",
-        "original_folder": "00_Portfolio_Ready/02_LID_Studio_Design"
+        "src":  "assets/work/08-00_Portfolio_Ready-02_LID_Studio_Design-01_Promotion.jpg",
+        "title":  "LID Studio - Promotional Design I",
+        "category":  "Graphic Design",
+        "original_folder":  "00_Portfolio_Ready/02_LID_Studio_Design"
     },
     {
-        "src": "assets/work/09-00_Portfolio_Ready-02_LID_Studio_Design-02_Promotion.jpg",
-        "title": "LID Studio - Promotional Design II",
-        "category": "Graphic Design",
-        "original_folder": "00_Portfolio_Ready/02_LID_Studio_Design"
+        "src":  "assets/work/09-00_Portfolio_Ready-02_LID_Studio_Design-02_Promotion.jpg",
+        "title":  "LID Studio - Promotional Design II",
+        "category":  "Graphic Design",
+        "original_folder":  "00_Portfolio_Ready/02_LID_Studio_Design"
     },
     {
-        "src": "assets/work/10-00_Portfolio_Ready-02_LID_Studio_Design-03_Social_Graphic.jpg",
-        "title": "LID Studio - Social Media Design I",
-        "category": "Graphic Design",
-        "original_folder": "00_Portfolio_Ready/02_LID_Studio_Design"
+        "src":  "assets/work/10-00_Portfolio_Ready-02_LID_Studio_Design-03_Social_Graphic.jpg",
+        "title":  "LID Studio - Social Media Design I",
+        "category":  "Graphic Design",
+        "original_folder":  "00_Portfolio_Ready/02_LID_Studio_Design"
     },
     {
-        "src": "assets/work/11-00_Portfolio_Ready-02_LID_Studio_Design-04_Social_Graphic.jpg",
-        "title": "LID Studio - Social Media Design II",
-        "category": "Graphic Design",
-        "original_folder": "00_Portfolio_Ready/02_LID_Studio_Design"
+        "src":  "assets/work/11-00_Portfolio_Ready-02_LID_Studio_Design-04_Social_Graphic.jpg",
+        "title":  "LID Studio - Social Media Design II",
+        "category":  "Graphic Design",
+        "original_folder":  "00_Portfolio_Ready/02_LID_Studio_Design"
     },
     {
-        "src": "assets/work/12-00_Portfolio_Ready-02_LID_Studio_Design-05_Brand_Graphic.webp",
-        "title": "LID Studio - Brand Graphic",
-        "category": "Graphic Design",
-        "original_folder": "00_Portfolio_Ready/02_LID_Studio_Design"
+        "src":  "assets/work/12-00_Portfolio_Ready-02_LID_Studio_Design-05_Brand_Graphic.webp",
+        "title":  "LID Studio - Brand Graphic",
+        "category":  "Graphic Design",
+        "original_folder":  "00_Portfolio_Ready/02_LID_Studio_Design"
     },
     {
-        "src": "assets/work/13-00_Portfolio_Ready-03_LID_Mothers_Day-01_Campaign_Promotion.jpg",
-        "title": "LID Studio - Mothers Day Campaign",
-        "category": "Campaigns",
-        "original_folder": "00_Portfolio_Ready/03_LID_Mothers_Day"
+        "src":  "assets/work/13-00_Portfolio_Ready-03_LID_Mothers_Day-01_Campaign_Promotion.jpg",
+        "title":  "LID Studio - Mothers Day Campaign",
+        "category":  "Campaigns",
+        "original_folder":  "00_Portfolio_Ready/03_LID_Mothers_Day"
     },
     {
-        "src": "assets/work/14-00_Portfolio_Ready-03_LID_Mothers_Day-02_Campaign_Image.jpg",
-        "title": "Mothers Day Campaign - Creative I",
-        "category": "Campaigns",
-        "original_folder": "00_Portfolio_Ready/03_LID_Mothers_Day"
+        "src":  "assets/work/14-00_Portfolio_Ready-03_LID_Mothers_Day-02_Campaign_Image.jpg",
+        "title":  "Mothers Day Campaign - Creative I",
+        "category":  "Campaigns",
+        "original_folder":  "00_Portfolio_Ready/03_LID_Mothers_Day"
     },
     {
-        "src": "assets/work/15-00_Portfolio_Ready-03_LID_Mothers_Day-03_Campaign_Image.jpg",
-        "title": "Mothers Day Campaign - Creative II",
-        "category": "Campaigns",
-        "original_folder": "00_Portfolio_Ready/03_LID_Mothers_Day"
+        "src":  "assets/work/15-00_Portfolio_Ready-03_LID_Mothers_Day-03_Campaign_Image.jpg",
+        "title":  "Mothers Day Campaign - Creative II",
+        "category":  "Campaigns",
+        "original_folder":  "00_Portfolio_Ready/03_LID_Mothers_Day"
     },
     {
-        "src": "assets/work/16-00_Portfolio_Ready-03_LID_Mothers_Day-04_Campaign_Image.jpg",
-        "title": "Mothers Day Campaign - Creative III",
-        "category": "Campaigns",
-        "original_folder": "00_Portfolio_Ready/03_LID_Mothers_Day"
+        "src":  "assets/work/16-00_Portfolio_Ready-03_LID_Mothers_Day-04_Campaign_Image.jpg",
+        "title":  "Mothers Day Campaign - Creative III",
+        "category":  "Campaigns",
+        "original_folder":  "00_Portfolio_Ready/03_LID_Mothers_Day"
     },
     {
-        "src": "assets/work/17-00_Portfolio_Ready-04_Retouching_Review-02_Retouch_Candidate.jpg",
-        "title": "Portrait Retouching Study I",
-        "category": "Retouching",
-        "original_folder": "00_Portfolio_Ready/04_Retouching_Review"
+        "src":  "assets/work/17-00_Portfolio_Ready-04_Retouching_Review-02_Retouch_Candidate.jpg",
+        "title":  "Portrait Retouching Study I",
+        "category":  "Retouching",
+        "original_folder":  "00_Portfolio_Ready/04_Retouching_Review"
     },
     {
-        "src": "assets/work/18-00_Portfolio_Ready-04_Retouching_Review-03_Retouch_Candidate.jpg",
-        "title": "Portrait Retouching Study II",
-        "category": "Retouching",
-        "original_folder": "00_Portfolio_Ready/04_Retouching_Review"
+        "src":  "assets/work/18-00_Portfolio_Ready-04_Retouching_Review-03_Retouch_Candidate.jpg",
+        "title":  "Portrait Retouching Study II",
+        "category":  "Retouching",
+        "original_folder":  "00_Portfolio_Ready/04_Retouching_Review"
     },
     {
-        "src": "assets/work/19-00_Portfolio_Ready-04_Retouching_Review-04_Retouch_Candidate.jpg",
-        "title": "Portrait Retouching Study III",
-        "category": "Retouching",
-        "original_folder": "00_Portfolio_Ready/04_Retouching_Review"
+        "src":  "assets/work/19-00_Portfolio_Ready-04_Retouching_Review-04_Retouch_Candidate.jpg",
+        "title":  "Portrait Retouching Study III",
+        "category":  "Retouching",
+        "original_folder":  "00_Portfolio_Ready/04_Retouching_Review"
     },
     {
-        "src": "assets/work/20-00_Portfolio_Ready-05_Brave_Selected-01_Advertising-01_Cultu.jpg",
-        "title": "Cultural Arts Event - Campaign Poster",
-        "category": "Advertising & Editorial",
-        "original_folder": "00_Portfolio_Ready/05_Brave_Selected"
+        "src":  "assets/work/20-00_Portfolio_Ready-05_Brave_Selected-01_Advertising-01_Cultu.jpg",
+        "title":  "Cultural Arts Event - Campaign Poster",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "00_Portfolio_Ready/05_Brave_Selected"
     },
     {
-        "src": "assets/work/21-00_Portfolio_Ready-05_Brave_Selected-01_Advertising-02_Bever.jpg",
-        "title": "Quinta Quintal - Beverage Promotion",
-        "category": "Advertising & Editorial",
-        "original_folder": "00_Portfolio_Ready/05_Brave_Selected"
+        "src":  "assets/work/21-00_Portfolio_Ready-05_Brave_Selected-01_Advertising-02_Bever.jpg",
+        "title":  "Quinta Quintal - Beverage Promotion",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "00_Portfolio_Ready/05_Brave_Selected"
     },
     {
-        "src": "assets/work/22-00_Portfolio_Ready-05_Brave_Selected-01_Advertising-03_Produ.jpg",
-        "title": "Product Launch - Teaser Campaign",
-        "category": "Advertising & Editorial",
-        "original_folder": "00_Portfolio_Ready/05_Brave_Selected"
+        "src":  "assets/work/22-00_Portfolio_Ready-05_Brave_Selected-01_Advertising-03_Produ.jpg",
+        "title":  "Product Launch - Teaser Campaign",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "00_Portfolio_Ready/05_Brave_Selected"
     },
     {
-        "src": "assets/work/23-00_Portfolio_Ready-05_Brave_Selected-01_Advertising-04_Chris.jpg",
-        "title": "Christmas Retail - Campaign Design",
-        "category": "Advertising & Editorial",
-        "original_folder": "00_Portfolio_Ready/05_Brave_Selected"
+        "src":  "assets/work/23-00_Portfolio_Ready-05_Brave_Selected-01_Advertising-04_Chris.jpg",
+        "title":  "Christmas Retail - Campaign Design",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "00_Portfolio_Ready/05_Brave_Selected"
     },
     {
-        "src": "assets/work/24-00_Portfolio_Ready-05_Brave_Selected-02_Product_Photography-.jpg",
-        "title": "Beverage Product Photography",
-        "category": "Advertising & Editorial",
-        "original_folder": "00_Portfolio_Ready/05_Brave_Selected"
+        "src":  "assets/work/24-00_Portfolio_Ready-05_Brave_Selected-02_Product_Photography-.jpg",
+        "title":  "Beverage Product Photography",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "00_Portfolio_Ready/05_Brave_Selected"
     },
     {
-        "src": "assets/work/25-00_Portfolio_Ready-05_Brave_Selected-02_Product_Photography-.jpg",
-        "title": "Spirits - Studio Product Photography",
-        "category": "Advertising & Editorial",
-        "original_folder": "00_Portfolio_Ready/05_Brave_Selected"
+        "src":  "assets/work/25-00_Portfolio_Ready-05_Brave_Selected-02_Product_Photography-.jpg",
+        "title":  "Spirits - Studio Product Photography",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "00_Portfolio_Ready/05_Brave_Selected"
     },
     {
-        "src": "assets/work/26-00_Portfolio_Ready-05_Brave_Selected-02_Product_Photography-.jpg",
-        "title": "Fragrance - Product Campaign",
-        "category": "Advertising & Editorial",
-        "original_folder": "00_Portfolio_Ready/05_Brave_Selected"
+        "src":  "assets/work/26-00_Portfolio_Ready-05_Brave_Selected-02_Product_Photography-.jpg",
+        "title":  "Fragrance - Product Campaign",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "00_Portfolio_Ready/05_Brave_Selected"
     },
     {
-        "src": "assets/work/27-00_Portfolio_Ready-05_Brave_Selected-02_Product_Photography-.jpg",
-        "title": "Skincare - Product Still Life",
-        "category": "Advertising & Editorial",
-        "original_folder": "00_Portfolio_Ready/05_Brave_Selected"
+        "src":  "assets/work/27-00_Portfolio_Ready-05_Brave_Selected-02_Product_Photography-.jpg",
+        "title":  "Skincare - Product Still Life",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "00_Portfolio_Ready/05_Brave_Selected"
     },
     {
-        "src": "assets/work/28-00_Portfolio_Ready-05_Brave_Selected-03_Editorial_Design-05_.jpg",
-        "title": "Restaurant - Editorial Menu Design",
-        "category": "Advertising & Editorial",
-        "original_folder": "00_Portfolio_Ready/05_Brave_Selected"
+        "src":  "assets/work/28-00_Portfolio_Ready-05_Brave_Selected-03_Editorial_Design-05_.jpg",
+        "title":  "Restaurant - Editorial Menu Design",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "00_Portfolio_Ready/05_Brave_Selected"
     },
     {
-        "src": "assets/work/29-lid-photography-imgi_22_712985164_18110905508309976_45671073.jpg",
-        "title": "LID Studio - Photography",
-        "category": "Photography",
-        "original_folder": "lid photography"
+        "src":  "assets/work/29-lid-photography-imgi_22_712985164_18110905508309976_45671073.jpg",
+        "title":  "LID Studio - Photography",
+        "category":  "Photography",
+        "original_folder":  "lid photography"
     },
     {
-        "src": "assets/work/SABLE_Signature_Project/01_SABLE_Brand_Identity.png",
-        "title": "SABLE - Brand Identity",
-        "category": "Branding",
-        "original_folder": "SABLE_Signature_Project"
+        "src":  "assets/work/SABLE_Signature_Project/01_SABLE_Brand_Identity.png",
+        "title":  "SABLE - Brand Identity",
+        "category":  "Branding",
+        "original_folder":  "SABLE_Signature_Project"
     },
     {
-        "src": "assets/work/SABLE_Signature_Project/02_SABLE_Campaign_Art_Direction.png",
-        "title": "SABLE - Campaign Art Direction",
-        "category": "Campaigns",
-        "original_folder": "SABLE_Signature_Project"
+        "src":  "assets/work/SABLE_Signature_Project/02_SABLE_Campaign_Art_Direction.png",
+        "title":  "SABLE - Campaign Art Direction",
+        "category":  "Campaigns",
+        "original_folder":  "SABLE_Signature_Project"
     },
     {
-        "src": "assets/work/SABLE_Signature_Project/03_SABLE_Brand_Case_Study.png",
-        "title": "SABLE - Brand Case Study",
-        "category": "Branding",
-        "original_folder": "SABLE_Signature_Project"
+        "src":  "assets/work/SABLE_Signature_Project/03_SABLE_Brand_Case_Study.png",
+        "title":  "SABLE - Brand Case Study",
+        "category":  "Branding",
+        "original_folder":  "SABLE_Signature_Project"
     },
     {
-        "src": "assets/work/SABLE_Signature_Project/04_SABLE_Branded_TShirt.png",
-        "title": "SABLE - Branded T-Shirt",
-        "category": "Branding",
-        "original_folder": "SABLE_Signature_Project"
+        "src":  "assets/work/SABLE_Signature_Project/04_SABLE_Branded_TShirt.png",
+        "title":  "SABLE - Branded T-Shirt",
+        "category":  "Branding",
+        "original_folder":  "SABLE_Signature_Project"
     },
     {
-        "src": "assets/work/SABLE_Signature_Project/05_SABLE_Branded_Hoodie.png",
-        "title": "SABLE - Branded Hoodie",
-        "category": "Branding",
-        "original_folder": "SABLE_Signature_Project"
+        "src":  "assets/work/SABLE_Signature_Project/05_SABLE_Branded_Hoodie.png",
+        "title":  "SABLE - Branded Hoodie",
+        "category":  "Branding",
+        "original_folder":  "SABLE_Signature_Project"
     },
     {
-        "src": "assets/work/SABLE_Signature_Project/06_SABLE_Branded_Cap.png",
-        "title": "SABLE - Branded Cap",
-        "category": "Branding",
-        "original_folder": "SABLE_Signature_Project"
+        "src":  "assets/work/SABLE_Signature_Project/06_SABLE_Branded_Cap.png",
+        "title":  "SABLE - Branded Cap",
+        "category":  "Branding",
+        "original_folder":  "SABLE_Signature_Project"
     },
     {
-        "src": "assets/work/SABLE_Signature_Project/07_SABLE_Woven_Accessories.png",
-        "title": "SABLE - Woven Accessories",
-        "category": "Branding",
-        "original_folder": "SABLE_Signature_Project"
+        "src":  "assets/work/SABLE_Signature_Project/07_SABLE_Woven_Accessories.png",
+        "title":  "SABLE - Woven Accessories",
+        "category":  "Branding",
+        "original_folder":  "SABLE_Signature_Project"
     },
     {
-        "src": "assets/work/SABLE_Signature_Project/08_SABLE_Insulated_Tumbler.png",
-        "title": "SABLE - Insulated Tumbler",
-        "category": "Branding",
-        "original_folder": "SABLE_Signature_Project"
+        "src":  "assets/work/SABLE_Signature_Project/08_SABLE_Insulated_Tumbler.png",
+        "title":  "SABLE - Insulated Tumbler",
+        "category":  "Branding",
+        "original_folder":  "SABLE_Signature_Project"
+    },
+    {
+        "src":  "assets/work/VERANE_Signature2_Project/01_VERANE_Brand_Identity.png",
+        "title":  "VERANE Luxury Fragrance - Brand Identity",
+        "category":  "Branding",
+        "original_folder":  "VERANE_Signature2_Project"
+    },
+    {
+        "src":  "assets/work/VERANE_Signature2_Project/02_VERANE_Launch_Campaign.png",
+        "title":  "VERANE - Fragrance Launch Campaign",
+        "category":  "Campaigns",
+        "original_folder":  "VERANE_Signature2_Project"
+    },
+    {
+        "src":  "assets/work/VERANE_Signature2_Project/03_VERANE_Fragrance_Editorial_01.png",
+        "title":  "VERANE - Fragrance Editorial I",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "VERANE_Signature2_Project"
+    },
+    {
+        "src":  "assets/work/VERANE_Signature2_Project/04_VERANE_Fragrance_Editorial_02.png",
+        "title":  "VERANE - Fragrance Editorial II",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "VERANE_Signature2_Project"
+    },
+    {
+        "src":  "assets/work/VERANE_Signature2_Project/05_VERANE_Fragrance_Editorial_03.png",
+        "title":  "VERANE - Fragrance Editorial III",
+        "category":  "Advertising \u0026 Editorial",
+        "original_folder":  "VERANE_Signature2_Project"
     }
 ]
